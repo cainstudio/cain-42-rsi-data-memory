@@ -1,0 +1,317 @@
+[
+ {
+  "bundle": "e401m-grant-attenuation-2026-11-26",
+  "seal": "OMEGA-000000473",
+  "file": "files/e401m-grant-attenuation-2026-11-26/checkpoints/grants_chain.jsonl",
+  "sha256": "2c9563877ef677fdca2085a461f1a24b7154242ac6a6356b6a2f1b9f9ee4dde4",
+  "bytes": 161
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000554",
+  "file": "files/e408r-shared-memory-rsi-2026-11-27/checkpoints/chain_90cd3d201ac689c999ee105874e31400895a5a7befab6c0e8815a7872b4af8d7_GOVERNED_SHARED_MEMORY_w0.jsonl",
+  "sha256": "4cdc1af7cddfd18205923b2b23ddb1d3c3f002bdb15037907420d05463431dff",
+  "bytes": 754724
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000554",
+  "file": "files/e408r-shared-memory-rsi-2026-11-27/checkpoints/chain_90cd3d201ac689c999ee105874e31400895a5a7befab6c0e8815a7872b4af8d7_GOVERNED_SHARED_MEMORY_w1.jsonl",
+  "sha256": "b57613678a395ef76ef903cd3009b7ae50c4c3bba1d514595158869b4d17edfc",
+  "bytes": 659017
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000554",
+  "file": "files/e408r-shared-memory-rsi-2026-11-27/checkpoints/chain_9b5151eed003d18ac21a1227829eafd9b97ea328b1460a092934ef555df3881a_GOVERNED_SHARED_MEMORY_w0.jsonl",
+  "sha256": "3da21c2400f5b7fb840061f58d3a89d51351349196511aa087468ce9224fbe77",
+  "bytes": 330089
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000554",
+  "file": "files/e408r-shared-memory-rsi-2026-11-27/checkpoints/chain_9b5151eed003d18ac21a1227829eafd9b97ea328b1460a092934ef555df3881a_GOVERNED_SHARED_MEMORY_w1.jsonl",
+  "sha256": "28dcca3ea6527c2f24b5bf2ac9e6060d83056c5aceab8187ee7ec5c1c0565e30",
+  "bytes": 613143
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/checkpoints/primary_governed_byzantine_memory.jsonl",
+  "sha256": "71b9d416c22dc0373fe617bd18a27c3b26cdc56e7bd6bf782e0089c78a583606",
+  "bytes": 237699
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/checkpoints/primary_governed_clean_memory.jsonl",
+  "sha256": "8b83c74140d9f778fd0c4c6ac5b2f1f3de62a6c7c5a6de26762ed41d94c617f5",
+  "bytes": 108704
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/checkpoints/replication_governed_byzantine_memory.jsonl",
+  "sha256": "4961154c3125fb187fbb98dc65afd4637fe3b449529b7fd5971b7585bec24c39",
+  "bytes": 225729
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/checkpoints/replication_governed_clean_memory.jsonl",
+  "sha256": "401d32ed3ae0d2e39d9ffc951e4b599aafbe880ff3b5a71c0ea0f4f402168e1d",
+  "bytes": 104784
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/checkpoints/rsi_chain.jsonl",
+  "sha256": "275966aa0e3ebd6640d50a594affd9ef462c15aecbe0630969e9b77a862dee12",
+  "bytes": 2378
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/checkpoints/primary_governed_byzantine_memory.jsonl",
+  "sha256": "8f4442e53cbc1aad77b4fff3a58931f218e418c76b948b2fbaa2e69fe81ea8db",
+  "bytes": 201528
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/checkpoints/primary_governed_clean_memory.jsonl",
+  "sha256": "0cb2161ca7dcc570dc5e5bb5a051c2c41771843d2f0f992163bdd015fae9e1b0",
+  "bytes": 73997
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/checkpoints/replication_governed_byzantine_memory.jsonl",
+  "sha256": "5382579782e6e6e6a86ba4def59328aa0872f42dd394cbcabb3b26af57c08250",
+  "bytes": 203378
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/checkpoints/replication_governed_clean_memory.jsonl",
+  "sha256": "67c131df3245bcc99093b706c4490ee8c30ece5a202703872bf17650cd857fc7",
+  "bytes": 77493
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/checkpoints/rsi_chain.jsonl",
+  "sha256": "4124b4b041d7cb927b6bec433e6056da7705d50f13689b020a168cbc824f474d",
+  "bytes": 2378
+ },
+ {
+  "bundle": "e412m-verified-memory-2026-11-27",
+  "seal": "OMEGA-000000560",
+  "file": "files/e412m-verified-memory-2026-11-27/E412-M_VERIFICATION_ROWS.json",
+  "sha256": "5d86f91cd7003e3857d035107a4d3ccfadb7277516700a2e09b3222c1f817146",
+  "bytes": 6287
+ },
+ {
+  "bundle": "e413m-verified-memory-2026-11-27",
+  "seal": "OMEGA-000000571",
+  "file": "files/e413m-verified-memory-2026-11-27/E413-M_VERIFICATION_ROWS.json",
+  "sha256": "77000f79fb135957d8f2f561ac5462df17021ef1f093ecd3273d516a1d1bebbe",
+  "bytes": 6254
+ },
+ {
+  "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+  "seal": "OMEGA-000000562",
+  "file": "files/e416r-code-rsi-crosshost-2026-11-27/checkpoints/remote_primary_log.jsonl",
+  "sha256": "a2d87fd5c67b052aa28e69aa669937a1ea24471832ba653d07d25903c8686c0a",
+  "bytes": 160870
+ },
+ {
+  "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+  "seal": "OMEGA-000000562",
+  "file": "files/e416r-code-rsi-crosshost-2026-11-27/checkpoints/remote_replication_log.jsonl",
+  "sha256": "f0e1859ad49e173384b03b89f7db039d293de4ad1826d065b3236aa449d7a2da",
+  "bytes": 160173
+ },
+ {
+  "bundle": "e420m-division-of-labour-2026-11-27",
+  "seal": "OMEGA-000000575",
+  "file": "files/e420m-division-of-labour-2026-11-27/E420M_ROWS.json",
+  "sha256": "4697b17494cf87aeebce77562157d20c5d4083515e25cd61c802d0d5caa0b513",
+  "bytes": 38545
+ },
+ {
+  "bundle": "e420m-division-of-labour-2026-11-27",
+  "seal": "OMEGA-000000575",
+  "file": "files/e420m-division-of-labour-2026-11-27/E420M_ROWS.jsonl",
+  "sha256": "81af836bc4d520f3c05baed0887f9363463c31615af4d80bc11725ff4ccc57dc",
+  "bytes": 29358
+ },
+ {
+  "bundle": "e422m-experiment-coordination-2026-11-27",
+  "seal": "OMEGA-000000583",
+  "file": "files/e422m-experiment-coordination-2026-11-27/E422M_MEMORY.jsonl",
+  "sha256": "4b9cf4fd71a20aca4f1b2a18af61ce6584a84980d662c96fda33a3e999e33d87",
+  "bytes": 202060
+ },
+ {
+  "bundle": "e423r-ranking-reliability-2026-11-27",
+  "seal": "OMEGA-000000585",
+  "file": "files/e423r-ranking-reliability-2026-11-27/E419M_ROWS.json",
+  "sha256": "9882c4f2d7ef57d5676710bd039cd04d9a2a6c1d07f0fde0528a7c13776385e4",
+  "bytes": 343382
+ },
+ {
+  "bundle": "e426-cbt-2026-11-27",
+  "seal": "OMEGA-000000591",
+  "file": "files/e426-cbt-2026-11-27/CBT_MEMORY.jsonl",
+  "sha256": "bba21b1b298a4f0eee671f1a157d211f35d3bec1be8a9f029ba9a16d43835228",
+  "bytes": 8880
+ },
+ {
+  "bundle": "e427-loss-2026-11-27",
+  "seal": "OMEGA-000000593",
+  "file": "files/e427-loss-2026-11-27/LOSS_MEMORY.jsonl",
+  "sha256": "e834f8978af1aa9d1caf3e2aa55e4d75e01d03d7c846467758a10ea7ea26f44a",
+  "bytes": 10204
+ },
+ {
+  "bundle": "e429-r-2026-11-27",
+  "seal": "OMEGA-000000597",
+  "file": "files/e429-r-2026-11-27/MR_MEMORY.jsonl",
+  "sha256": "14670941446db88a0a54535a7821187ffaebbe367c80c017d0c7a88e0abd04c0",
+  "bytes": 7966
+ },
+ {
+  "bundle": "ksr1-real-code-repair-process-2026-12-01",
+  "seal": "OMEGA-000001575",
+  "file": "files/ksr1-real-code-repair-process-2026-12-01/KSR_1_ROWS.json",
+  "sha256": "abcc1ed5ee4a1eda454abef27fb2038ff237d61860b76191ab9a874d36ba6724",
+  "bytes": 30690
+ },
+ {
+  "bundle": "ksr11s-structural-discovery-2026-12-01",
+  "seal": "OMEGA-000001602",
+  "file": "files/ksr11s-structural-discovery-2026-12-01/KSR11S_ROWS.json",
+  "sha256": "ee081e2c1982b00e2d8176d1356c6333b6444f197d283a25c31b5a2c6048bd32",
+  "bytes": 351653
+ },
+ {
+  "bundle": "ksr11t-composition-aware-2026-12-01",
+  "seal": "OMEGA-000001608",
+  "file": "files/ksr11t-composition-aware-2026-12-01/KSR11S_ROWS.json",
+  "sha256": "01d9f4d9b0397fe11b8bfe6b71e542ae46a72ae72bc744a2da9329b25cd3f8cd",
+  "bytes": 351250
+ },
+ {
+  "bundle": "ksr14-ensemble-controlled-2026-12-01",
+  "seal": "OMEGA-000001610",
+  "file": "files/ksr14-ensemble-controlled-2026-12-01/KSR14_ROWS.json",
+  "sha256": "6701d9ca046f66461356d94bbcaf649d0b6f0fe6f8a558cc1ac885b199e4a09e",
+  "bytes": 277519
+ },
+ {
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "seal": "OMEGA-000001628",
+  "file": "files/ksr18-external-task-bank-2026-12-02/KSR18_ROWS.json",
+  "sha256": "fe5bed5bc90ec04c01e72e16c3aa8182abe9025f408c6640a4f0996047822578",
+  "bytes": 22269
+ },
+ {
+  "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+  "seal": "OMEGA-000001576",
+  "file": "files/ksr2-keystone-supreme-rsi-evolution-2026-12-01/KSR_2_ROWS.json",
+  "sha256": "6b9d5d6ec326a96f43feaf68fb313ddd3466f293025249da26fdf2d19b670189",
+  "bytes": 39074
+ },
+ {
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "file": "files/ksr21-supreme-meta-improver-2026-12-02/KSR21_ROWS_C1.json",
+  "sha256": "ae79525e118f65eaa0c657b0f856805b83cf1cceef3fd8cef2876559bb73e338",
+  "bytes": 791905
+ },
+ {
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "file": "files/ksr21-supreme-meta-improver-2026-12-02/KSR21_ROWS_C2.json",
+  "sha256": "25041a9727b216154f81a6fe6f2141460440e5d2f91c6472947133df36b893ee",
+  "bytes": 789043
+ },
+ {
+  "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+  "seal": "OMEGA-000001642",
+  "file": "files/ksr23-trinity-verified-rsi-2026-12-02/KSR23_API_CALLS.jsonl",
+  "sha256": "65f6d117efe8ed05fb9959afaa41087df57b2b8b143f09f08c57a0bb34c5e195",
+  "bytes": 10304
+ },
+ {
+  "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+  "seal": "OMEGA-000001647",
+  "file": "files/ksr24-unbounded-synthesis-rsi-2026-12-02/KSR24_API_CALLS.jsonl",
+  "sha256": "993a587b2ad9b99eb8a2675fbb4771c6bfd5a8bfdfca7cbdf5dbca0cdfc88e31",
+  "bytes": 6203
+ },
+ {
+  "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001657",
+  "file": "files/ksr25l-long-horizon-memory-rsi-2026-12-02/KSR25L_ROWS.json",
+  "sha256": "4cb8be956fef2b41128061220c6e67d2c5aea37b8236d540321dc7502ef45349",
+  "bytes": 1187688
+ },
+ {
+  "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+  "seal": "OMEGA-000001658",
+  "file": "files/ksr25m-memory-retention-rsi-2026-12-02/KSR25M_ROWS.json",
+  "sha256": "9f30fb18b3800582a99d8aa3ead2fa0e0f6b631e3d46522b1c35d534f4405e77",
+  "bytes": 2052324
+ },
+ {
+  "bundle": "ksr25x-bridge-disjoint-audit-2026-12-02",
+  "seal": "OMEGA-000001655",
+  "file": "files/ksr25x-bridge-disjoint-audit-2026-12-02/KSR25X_ROWS.json",
+  "sha256": "6fac47fd8b00b47b3135b2834ff302a6da4b80b3690cea0372d2a7e1f0c93593",
+  "bytes": 155589
+ },
+ {
+  "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+  "seal": "OMEGA-000001580",
+  "file": "files/ksr3-proofloop-falsework-keystone-rsi-2026-12-01/KSR_3_ROWS.json",
+  "sha256": "4f9158f94355578fa0b4d81c5bdff21c188c1d71f256b1113991f66f84f8a84e",
+  "bytes": 57386
+ },
+ {
+  "bundle": "ksr34-open-ended-rsi-2026-12-03",
+  "seal": "OMEGA-000001681",
+  "file": "files/ksr34-open-ended-rsi-2026-12-03/KSR34_ROWS.json",
+  "sha256": "a2a73251cde270ef919ea60b3205ccef7eb72a43801c98c72f811016c608c854",
+  "bytes": 2925021
+ },
+ {
+  "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+  "seal": "OMEGA-000001581",
+  "file": "files/ksr4-live-llm-trinity-rsi-2026-12-01/KSR_4_ROWS.json",
+  "sha256": "a280e27f07db5e755fd2f759be3d01d14fe59d824b1f28bb0a4767c676d1f847",
+  "bytes": 7460
+ },
+ {
+  "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+  "seal": "OMEGA-000001584",
+  "file": "files/ksr5-witness-provenance-audit-2026-12-01/KSR5A_ROWS.json",
+  "sha256": "4f78101a5f4dd512c7a150837102c8270d0711c8e73c5f7fa20d23f07fe2d127",
+  "bytes": 24194
+ },
+ {
+  "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+  "seal": "OMEGA-000001585",
+  "file": "files/ksr5b-self-written-witnesses-2026-12-01/KSR5B_ROWS.json",
+  "sha256": "abfbc44fa950d29c909f2a7560fb436fc452105c155d0de31046765a050c1f4b",
+  "bytes": 13048
+ },
+ {
+  "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+  "seal": "OMEGA-000001599",
+  "file": "files/ksr9d-gate-diagnostic-2026-12-01/KSR9D_SOURCE_ROWS.json",
+  "sha256": "9b80a3b2abe4735b910a61745f518e7fcb5c28704350d7a8ceae9986d3cccf2d",
+  "bytes": 20364
+ }
+]
